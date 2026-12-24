@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xgaming6285.github.io/counterlight-astro-demo/sitemap.xml
